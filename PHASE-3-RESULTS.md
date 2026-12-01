@@ -16,15 +16,15 @@ persistent player was introduced.
 
 ## Runtime and dependencies
 
-| Tool | Validated version |
-|---|---|
-| Node | 22.23.4, unchanged pin |
-| npm | 10.9.4 |
-| React / React DOM | 18.3.1, retained |
-| Vite | 8.3.5 |
-| Vike | 0.4.268 |
-| React Vite plugin | 6.1.2 |
-| Sharp | 0.35.5 |
+| Tool              | Validated version      |
+| ----------------- | ---------------------- |
+| Node              | 22.23.4, unchanged pin |
+| npm               | 10.9.4                 |
+| React / React DOM | 18.3.1, retained       |
+| Vite              | 8.3.5                  |
+| Vike              | 0.4.268                |
+| React Vite plugin | 6.1.2                  |
+| Sharp             | 0.35.5                 |
 
 Validation used native macOS arm64 with isolated official Node/npm binaries,
 not the host shell's default Node 20. The Node archive bundled npm 10.9.9;
@@ -102,7 +102,7 @@ ingestion behavior behind a native Netlify event adapter.
   [bio/](./src/pages/bio/), [videos/](./src/pages/videos/),
   [photos/](./src/pages/photos/), [press/](./src/pages/press/),
   [contact/](./src/pages/contact/), [thanks/](./src/pages/thanks/),
-  [404/](./src/pages/404/), and [_error/](./src/pages/_error/).
+  [404/](./src/pages/404/), and [\_error/](./src/pages/_error/).
 - [scripts/generate-assets.mjs](./scripts/generate-assets.mjs),
   [scripts/image-settings.json](./scripts/image-settings.json),
   [scripts/finalize-build.mjs](./scripts/finalize-build.mjs),
@@ -122,15 +122,15 @@ The Node pin, existing GitHub Actions workflow, source image bytes, and
 
 ## Routes and SEO
 
-| Route | Local development | Production preview | Static HTML |
-|---|---|---|---|
-| `/` | 200 | 200 | yes |
-| `/bio/` | 200 | 200 | yes |
-| `/videos/` | 200 | 200 | yes |
-| `/photos/` | 200 | 200 | yes |
-| `/press/` | 200 | 200 | yes |
-| `/contact/` | 200 | 200 | yes |
-| `/thanks/` | 200 | 200 | yes, noindex |
+| Route       | Local development | Production preview | Static HTML  |
+| ----------- | ----------------- | ------------------ | ------------ |
+| `/`         | 200               | 200                | yes          |
+| `/bio/`     | 200               | 200                | yes          |
+| `/videos/`  | 200               | 200                | yes          |
+| `/photos/`  | 200               | 200                | yes          |
+| `/press/`   | 200               | 200                | yes          |
+| `/contact/` | 200               | 200                | yes          |
+| `/thanks/`  | 200               | 200                | yes, noindex |
 
 The build prerenders eight route documents including `/404/`, then copies the
 error document to root `404.html`. Unknown URLs and both retired starter routes
@@ -269,7 +269,7 @@ git diff --name-only -- src/images src/components/layout.css .nvmrc .github/work
   Contact at desktop/mobile widths. Existing Gatsby baseline hydration errors
   were observed; Vite-only browser verification reported none.
 - Netlify library `zipFunctions(..., { config: { "*": {
-  nodeBundler: "esbuild" } } })` packaged the final function successfully.
+nodeBundler: "esbuild" } } })` packaged the final function successfully.
 - Local `curl` POST to `/api/sendMetric`: explicit 503 JSON, no UDP handler.
 - Protected source images/CSS/runtime/CI had no Git diff; index had no changes.
 

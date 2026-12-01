@@ -66,17 +66,19 @@ const Bio = () => {
         album.
         <br />
         <br />
-        With <b>Lauren Viera</b> joining on keyboards in 2025, the
-        band entered another period of transformation. NightWraith's current and
-        former members also have roots in{" "}
+        With <b>Lauren Viera</b> joining on keyboards in 2025, the band entered
+        another period of transformation. NightWraith's current and former
+        members also have roots in{" "}
         <b>Primitive Man, In the Company of Serpents</b> and <b>Dreadnought</b>,
         reflecting the strange cross section of Denver's heavy music scene that
         has surrounded the project from its beginning.
         <br />
         <br />
         Nearly ten years after forming, NightWraith has completed their{" "}
-        <b>fourth full-length album, <i>Impending Rebellion</i></b>, scheduled
-        for release in 2027 through{" "}
+        <b>
+          fourth full-length album, <i>Impending Rebellion</i>
+        </b>
+        , scheduled for release in 2027 through{" "}
         <a
           href="https://artgatesrecords.com/"
           target="_blank"
@@ -84,16 +86,16 @@ const Bio = () => {
         >
           Art Gates Records
         </a>
-        . The new record promises to be darker, heavier, and more focused,
-        while pushing further into the contrasts that have gradually come
-        to define the band. Death metal aggression sits beside nostalgic
-        synth tones, bleakness gives way to melody, and moments of tension
-        open into something strangely triumphant.
+        . The new record promises to be darker, heavier, and more focused, while
+        pushing further into the contrasts that have gradually come to define
+        the band. Death metal aggression sits beside nostalgic synth tones,
+        bleakness gives way to melody, and moments of tension open into
+        something strangely triumphant.
         <br />
         <br />
-        Four albums in, NightWraith sounds less interested than ever in
-        where those elements are supposed to belong, and more certain of
-        what to actually do with them.
+        Four albums in, NightWraith sounds less interested than ever in where
+        those elements are supposed to belong, and more certain of what to
+        actually do with them.
         <br />
       </div>
     </Layout>

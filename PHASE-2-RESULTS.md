@@ -23,16 +23,16 @@ uncommitted and unstaged.
 
 ## 2. Exact files changed
 
-| File | Operation | Purpose |
-|---|---|---|
-| [README.md](./README.md) | Modified | Update removed structure entries and link contracts/return-route notes; setup commands unchanged |
-| [gatsby-config.js](./gatsby-config.js) | Modified | Explicitly exclude `/thanks/` from existing sitemap plugin |
-| `gatsby-node.js` | Deleted | Its only export registered the unwanted DSG demo |
-| `src/pages/using-typescript.tsx` | Deleted | Remove unused indexable starter page |
-| `src/templates/using-dsg.js` | Deleted | Remove unused DSG template |
-| [src/pages/thanks.js](./src/pages/thanks.js) | Added | Existing-layout, noindex return destination |
-| [docs/NETLIFY-CONTRACTS.md](./docs/NETLIFY-CONTRACTS.md) | Added | Hosting/integration contracts and manual acceptance tests |
-| [PHASE-2-RESULTS.md](./PHASE-2-RESULTS.md) | Added | Requested local independent-review report |
+| File                                                     | Operation | Purpose                                                                                          |
+| -------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------------------ |
+| [README.md](./README.md)                                 | Modified  | Update removed structure entries and link contracts/return-route notes; setup commands unchanged |
+| [gatsby-config.js](./gatsby-config.js)                   | Modified  | Explicitly exclude `/thanks/` from existing sitemap plugin                                       |
+| `gatsby-node.js`                                         | Deleted   | Its only export registered the unwanted DSG demo                                                 |
+| `src/pages/using-typescript.tsx`                         | Deleted   | Remove unused indexable starter page                                                             |
+| `src/templates/using-dsg.js`                             | Deleted   | Remove unused DSG template                                                                       |
+| [src/pages/thanks.js](./src/pages/thanks.js)             | Added     | Existing-layout, noindex return destination                                                      |
+| [docs/NETLIFY-CONTRACTS.md](./docs/NETLIFY-CONTRACTS.md) | Added     | Hosting/integration contracts and manual acceptance tests                                        |
+| [PHASE-2-RESULTS.md](./PHASE-2-RESULTS.md)               | Added     | Requested local independent-review report                                                        |
 
 No changes to package manifests/lockfile, runtime pin, workflow, existing page
 components, shared components, CSS, images, metrics function, SEO helper,
@@ -74,10 +74,10 @@ requires log/dashboard confirmation; an advisory engine does not guarantee it.
 
 Public GET-only checks against production and historical Phase 1 preview:
 
-| Origin | Contact | Thanks | Metrics GET |
-|---|---|---|---|
-| `https://nightwraithband.com` | 200 | 404 | 405 JSON |
-| `https://deploy-preview-7--sprightly-biscochitos-f0b9dc.netlify.app` | 200 | 404 | 405 JSON |
+| Origin                                                               | Contact | Thanks | Metrics GET |
+| -------------------------------------------------------------------- | ------- | ------ | ----------- |
+| `https://nightwraithband.com`                                        | 200     | 404    | 405 JSON    |
+| `https://deploy-preview-7--sprightly-biscochitos-f0b9dc.netlify.app` | 200     | 404    | 405 JSON    |
 
 Both report `Server: Netlify`. Deployed form markup is consistent with Netlify
 processing (detection attribute stripped, hidden fields retained), but neither
@@ -290,26 +290,26 @@ python3 "$SESSION/phase2-checks.py" http http://127.0.0.1:9012
 
 ### Verification results
 
-| Check | Result |
-|---|---|
-| Six legitimate routes, initial HTML | HTTP 200; passed |
-| `/thanks/` | HTTP 200, correct content, noindex/canonical and links |
-| Removed starter routes | HTTP 404 with custom error content |
-| Unknown route | HTTP 404 with custom error content |
-| Existing custom 404 documents | Generated; explicit `/404/` returns 200 as before |
-| Titles, meta tags, canonicals, JSON-LD | Match baseline on all existing routes |
-| Iframes/embedded media attributes | Match baseline |
-| Header/navigation, main text and links | Match baseline |
-| Contact detection/method/action/fields | Match baseline, including honeypot |
-| Robots | Byte-identical to baseline |
-| Sitemap | Exactly six legitimate canonical URLs |
-| Starter HTML/page-data artifacts | Absent |
-| Metrics source | SHA-256 identical; compiled function and manifest present |
-| Unexpected HTML pages | None |
-| New-page Prettier check | Passed |
-| Diff whitespace check | Passed |
-| Protected source/config/dependency diff | Empty |
-| Staged diff | Empty |
+| Check                                   | Result                                                    |
+| --------------------------------------- | --------------------------------------------------------- |
+| Six legitimate routes, initial HTML     | HTTP 200; passed                                          |
+| `/thanks/`                              | HTTP 200, correct content, noindex/canonical and links    |
+| Removed starter routes                  | HTTP 404 with custom error content                        |
+| Unknown route                           | HTTP 404 with custom error content                        |
+| Existing custom 404 documents           | Generated; explicit `/404/` returns 200 as before         |
+| Titles, meta tags, canonicals, JSON-LD  | Match baseline on all existing routes                     |
+| Iframes/embedded media attributes       | Match baseline                                            |
+| Header/navigation, main text and links  | Match baseline                                            |
+| Contact detection/method/action/fields  | Match baseline, including honeypot                        |
+| Robots                                  | Byte-identical to baseline                                |
+| Sitemap                                 | Exactly six legitimate canonical URLs                     |
+| Starter HTML/page-data artifacts        | Absent                                                    |
+| Metrics source                          | SHA-256 identical; compiled function and manifest present |
+| Unexpected HTML pages                   | None                                                      |
+| New-page Prettier check                 | Passed                                                    |
+| Diff whitespace check                   | Passed                                                    |
+| Protected source/config/dependency diff | Empty                                                     |
+| Staged diff                             | Empty                                                     |
 
 Additional executed commands:
 

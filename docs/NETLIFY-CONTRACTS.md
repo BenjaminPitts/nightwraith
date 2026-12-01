@@ -28,15 +28,15 @@ Do not record secret environment-variable or ingestion configuration values.
 
 [netlify.toml](../netlify.toml) explicitly declares:
 
-| Setting | Contract |
-|---|---|
-| Build command | `npm run build` |
-| Publish directory | `dist/client` |
-| Function directory | `netlify/functions` |
-| Function bundler | `esbuild` |
-| Build Node | `22.23.4` |
-| Build npm | `10.9.4` |
-| API rewrite | `/api/sendMetric` -> `/.netlify/functions/sendMetric`, forced HTTP 200 rewrite |
+| Setting            | Contract                                                                       |
+| ------------------ | ------------------------------------------------------------------------------ |
+| Build command      | `npm run build`                                                                |
+| Publish directory  | `dist/client`                                                                  |
+| Function directory | `netlify/functions`                                                            |
+| Function bundler   | `esbuild`                                                                      |
+| Build Node         | `22.23.4`                                                                      |
+| Build npm          | `10.9.4`                                                                       |
+| API rewrite        | `/api/sendMetric` -> `/.netlify/functions/sendMetric`, forced HTTP 200 rewrite |
 
 The 200 rewrite is an internal proxy rule, not a guarantee of a 200 function
 response. Handler errors still return their own status codes.
@@ -79,17 +79,17 @@ Before deploying this migration, inspect:
    The official Node archive used here bundles npm 10.9.9, so explicit npm
    selection matters.
 3. **Keep the dashboard-installed Essential Gatsby plugin while `main` still
-  uses Gatsby.** UI-installed plugins run in all deploy contexts; removing it
-  would also affect production. This branch's `netlify.toml` sets
-  `NETLIFY_SKIP_GATSBY_BUILD_PLUGIN = "true"` only under
-  `[context.deploy-preview.environment]`. Plugin 3.8.4 explicitly checks this
-  flag before its build lifecycle work, including the image-CDN cache write.
-  This skips Gatsby work for deploy previews using this configuration, not
-  production or branch deploys; native Netlify Functions remain enabled.
-  Confirm the resolved preview environment and successful post-build steps in
-  the next Netlify log. A local `npm run build` does not run Netlify plugins.
-  See [Netlify plugin context rules](https://docs.netlify.com/extend/install-and-use/build-plugins/#configure-by-deploy-context)
-  and the [3.8.4 skip guard](https://unpkg.com/@netlify/plugin-gatsby@3.8.4/lib/helpers/config.js).
+   uses Gatsby.** UI-installed plugins run in all deploy contexts; removing it
+   would also affect production. This branch's `netlify.toml` sets
+   `NETLIFY_SKIP_GATSBY_BUILD_PLUGIN = "true"` only under
+   `[context.deploy-preview.environment]`. Plugin 3.8.4 explicitly checks this
+   flag before its build lifecycle work, including the image-CDN cache write.
+   This skips Gatsby work for deploy previews using this configuration, not
+   production or branch deploys; native Netlify Functions remain enabled.
+   Confirm the resolved preview environment and successful post-build steps in
+   the next Netlify log. A local `npm run build` does not run Netlify plugins.
+   See [Netlify plugin context rules](https://docs.netlify.com/extend/install-and-use/build-plugins/#configure-by-deploy-context)
+   and the [3.8.4 skip guard](https://unpkg.com/@netlify/plugin-gatsby@3.8.4/lib/helpers/config.js).
 4. Existing dashboard redirects/headers, domain aliases, slash normalization,
    build cache, framework autodetection, and install flags. Do not retain an
    unrelated SPA fallback that turns missing URLs into homepage HTTP 200.
@@ -112,19 +112,19 @@ that the production Gatsby plugin has been disabled.
 Before the owner starts the first Vite production build:
 
 1. Coordinate this change with the production cutover. Keep the runtime while
-  builds still need Gatsby, including queued or in-progress Gatsby builds.
+   builds still need Gatsby, including queued or in-progress Gatsby builds.
 2. In Netlify, select the NightWraith project, then open
-  **Project configuration > Developer settings**. Under **Build settings**,
-  find **Essential Gatsby** in the **Runtime** field and select **Remove**.
+   **Project configuration > Developer settings**. Under **Build settings**,
+   find **Essential Gatsby** in the **Runtime** field and select **Remove**.
 3. Also inspect **Project configuration > Developer settings > Build plugins**.
-  If Essential Gatsby / `@netlify/plugin-gatsby` is listed as an enabled plugin,
-  select **Disable** on its card. Removal from one installation mechanism does
-  not guarantee removal from another; leave unrelated plugins untouched.
+   If Essential Gatsby / `@netlify/plugin-gatsby` is listed as an enabled plugin,
+   select **Disable** on its card. Removal from one installation mechanism does
+   not guarantee removal from another; leave unrelated plugins untouched.
 4. Confirm the production build still uses `npm run build`, publishes
-  `dist/client`, and retains `netlify/functions`. On the next owner-approved
-  build, verify the resolved plugin list/logs no longer run Essential Gatsby
-  or its cache, image-CDN, SSR, DSG, or Gatsby API lifecycle work. Verify the
-  native `sendMetric` function remains present.
+   `dist/client`, and retains `netlify/functions`. On the next owner-approved
+   build, verify the resolved plugin list/logs no longer run Essential Gatsby
+   or its cache, image-CDN, SSR, DSG, or Gatsby API lifecycle work. Verify the
+   native `sendMetric` function remains present.
 
 These are manual instructions, not completed dashboard actions. No deployment
 was triggered. See Netlify's [plugin removal instructions](https://docs.netlify.com/extend/install-and-use/build-plugins/#remove-a-plugin).
@@ -135,15 +135,15 @@ was triggered. See Netlify's [plugin removal instructions](https://docs.netlify.
 
 [src/components/form.jsx](../src/components/form.jsx) preserves:
 
-| Contract | Value |
-|---|---|
-| Form name | `contact` |
-| Submission | Native browser POST, default URL-encoded fields |
-| Action | `/thanks/` on the current origin |
-| Detection | `data-netlify="true"` |
+| Contract                   | Value                                               |
+| -------------------------- | --------------------------------------------------- |
+| Form name                  | `contact`                                           |
+| Submission                 | Native browser POST, default URL-encoded fields     |
+| Action                     | `/thanks/` on the current origin                    |
+| Detection                  | `data-netlify="true"`                               |
 | Honeypot declaration/field | `netlify-honeypot="bot-field"` / hidden `bot-field` |
-| Hidden form identity | `form-name=contact` |
-| User fields | `name`, `email`, `message` |
+| Hidden form identity       | `form-name=contact`                                 |
+| User fields                | `name`, `email`, `message`                          |
 
 The unused misspelled `netifly` prop was removed during final cleanup; the correct
 Netlify attributes remain, and user fields now have accessible names.
@@ -280,10 +280,10 @@ real 404 status and custom content, not stale cached pages.
 
 Phase 2 recorded read-only GETs on October 26, 2026:
 
-| Origin | `/contact/` | `/thanks/` | `/api/sendMetric` GET |
-|---|---|---|---|
-| `https://nightwraithband.com` | 200 | 404 | 405 JSON |
-| `https://deploy-preview-7--sprightly-biscochitos-f0b9dc.netlify.app` | 200 | 404 | 405 JSON |
+| Origin                                                               | `/contact/` | `/thanks/` | `/api/sendMetric` GET |
+| -------------------------------------------------------------------- | ----------- | ---------- | --------------------- |
+| `https://nightwraithband.com`                                        | 200         | 404        | 405 JSON              |
+| `https://deploy-preview-7--sprightly-biscochitos-f0b9dc.netlify.app` | 200         | 404        | 405 JSON              |
 
 Both reported `Server: Netlify`. Contact HTML was consistent with Netlify's form
 post-processing. These observations concern older deploys and do not establish

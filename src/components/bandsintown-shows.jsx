@@ -81,7 +81,12 @@ export default function BandsintownShows() {
         <div ref={widgetHost} />
       </div>
       <div className="shows-links">
-        <a className="text-link" href={artistUrl} target="_blank" rel="noreferrer">
+        <a
+          className="text-link"
+          href={artistUrl}
+          target="_blank"
+          rel="noreferrer"
+        >
           View dates on Bandsintown
         </a>
         <a className="text-link" href="/contact/">

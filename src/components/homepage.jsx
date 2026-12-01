@@ -109,20 +109,23 @@ const HomePage = () => (
         </div>
       </section>
 
-      <section className="home-section home-section--toned music-section" id="music">
+      <section
+        className="home-section home-section--toned music-section"
+        id="music"
+      >
         <div className="section-heading music-heading">
           <h2>Music</h2>
         </div>
         <div className="music-album">
           <div className="music-art">
-          <OptimizedImage
-            src="../images/divergence-sm.jpg"
-            width={1000}
-            quality={85}
-            alt="Divergence album artwork"
-            imageStyle={{ display: "block", width: "100%", height: "auto" }}
-            style={{ width: "100%", maxWidth: "none" }}
-          />
+            <OptimizedImage
+              src="../images/divergence-sm.jpg"
+              width={1000}
+              quality={85}
+              alt="Divergence album artwork"
+              imageStyle={{ display: "block", width: "100%", height: "auto" }}
+              style={{ width: "100%", maxWidth: "none" }}
+            />
           </div>
           <div className="music-copy">
             <h3 className="album-title">Divergence</h3>
@@ -200,10 +203,32 @@ const HomePage = () => (
         </div>
         <div className="about-copy">
           <p>
-            NightWraith is a melodic heavy metal band from Denver, Colorado, formed in 2016. Longtime musical companions in the Denver metal scene, the band combines death metal aggression, progressive songwriting, and '80s-inspired synthesizers while their lyrics explore mortality, nature, and the search for meaning. NightWraith released its self-titled debut in 2019, followed by <i>Offering </i> (2022), as keyboards and classic rock tones became increasingly important to their sound.
+            NightWraith is a melodic heavy metal band from Denver, Colorado,
+            formed in 2016. Longtime musical companions in the Denver metal
+            scene, the band combines death metal aggression, progressive
+            songwriting, and '80s-inspired synthesizers while their lyrics
+            explore mortality, nature, and the search for meaning. NightWraith
+            released its self-titled debut in 2019, followed by <i>Offering </i>{" "}
+            (2022), as keyboards and classic rock tones became increasingly
+            important to their sound.
           </p>
           <p>
-            On their third album, <i>Divergence </i> (2024), driving percussion and harmonized guitars meet analog synthesizers and cinematic melodies. Friends from Dreadnought, Wayfarer, Dragondeer, and The Nightsweats contributed to the sessions, while producer Zack Ohren (Machine Head, Immolation) mixed and mastered the album. Their upcoming fourth album, <i>Impending Rebellion</i>, is scheduled for release in 2027 via <a href="https://artgatesrecords.com/" target="_blank" rel="noreferrer">Art Gates Records</a> which promises to be their darkest and most cohesive material to date.
+            On their third album, <i>Divergence </i> (2024), driving percussion
+            and harmonized guitars meet analog synthesizers and cinematic
+            melodies. Friends from Dreadnought, Wayfarer, Dragondeer, and The
+            Nightsweats contributed to the sessions, while producer Zack Ohren
+            (Machine Head, Immolation) mixed and mastered the album. Their
+            upcoming fourth album, <i>Impending Rebellion</i>, is scheduled for
+            release in 2027 via{" "}
+            <a
+              href="https://artgatesrecords.com/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Art Gates Records
+            </a>{" "}
+            which promises to be their darkest and most cohesive material to
+            date.
           </p>
           <a className="text-link" href="/bio/">
             Full Biography
@@ -224,7 +249,10 @@ const HomePage = () => (
         </a>
       </section>
 
-      <section className="home-section home-section--toned press-section" id="press">
+      <section
+        className="home-section home-section--toned press-section"
+        id="press"
+      >
         <h2>Press</h2>
         <div className="press-content">
           <div className="press-quotes">

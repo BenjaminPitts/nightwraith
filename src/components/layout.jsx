@@ -26,10 +26,34 @@ const Layout = ({ children, fullWidth = false }) => (
           <a href="/contact/">Contact</a>
         </nav>
         <div className="footer-socials" aria-label="NightWraith elsewhere">
-          <a href="https://nightwraith.bandcamp.com/" target="_blank" rel="noreferrer">Bandcamp</a>
-          <a href="https://open.spotify.com/artist/4xM6FsTNQOl7OuzAZ0FgXm" target="_blank" rel="noreferrer">Spotify</a>
-          <a href="https://www.instagram.com/nightwraithband/" target="_blank" rel="noreferrer">Instagram</a>
-          <a href="https://www.facebook.com/nightwraithband" target="_blank" rel="noreferrer">Facebook</a>
+          <a
+            href="https://nightwraith.bandcamp.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Bandcamp
+          </a>
+          <a
+            href="https://open.spotify.com/artist/4xM6FsTNQOl7OuzAZ0FgXm"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Spotify
+          </a>
+          <a
+            href="https://www.instagram.com/nightwraithband/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://www.facebook.com/nightwraithband"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Facebook
+          </a>
         </div>
         <a
           className="footer-download"
@@ -39,7 +63,9 @@ const Layout = ({ children, fullWidth = false }) => (
         >
           Download logo
         </a>
-        <p className="copyright">© {new Date().getFullYear()} NightWraith · Denver, Colorado</p>
+        <p className="copyright">
+          © {new Date().getFullYear()} NightWraith · Denver, Colorado
+        </p>
       </footer>
     </div>
   </>

@@ -60,7 +60,12 @@ const Header = ({ isHome = false }) => {
                 {label}
               </a>
             ))}
-            <a href="https://nightwraith.bandcamp.com/merch" target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>
+            <a
+              href="https://nightwraith.bandcamp.com/merch"
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setMenuOpen(false)}
+            >
               Bandcamp store
             </a>
           </div>

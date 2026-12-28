@@ -25,6 +25,29 @@ const Press = () => {
       <h1>Press</h1>
       <div className="press">
         <h3>
+          12/9/2026{" "}
+          <a
+            href="https://metalduchess.substack.com/p/nightwraith-on-their-latest-album"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {" "}
+            Metal Duchess (ZA)
+          </a>
+        </h3>
+        <h3>
+          12/1/2026{" "}
+          <a
+            href="https://artgatesrecords.com/a-new-alliance-in-the-dark-nightwraith-join-art-gates-records"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {" "}
+            Art Gates Records (ES)
+          </a>
+        </h3>
+        <br />
+        <h3>
           12/18/2025{" "}
           <a
             href="https://www.decibelmagazine.com/2025/12/18/track-premiere-nightwraith-the-candlelight/"
